@@ -1,4 +1,4 @@
-#### Decommission a node before shutdown
+#### Disable new shards allocation
 
 ```
 curl -XPUT localhost:9200/_cluster/settings -d '{
